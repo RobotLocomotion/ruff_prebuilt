@@ -25,7 +25,7 @@ def _toolchain_repository_rule_impl(repo_ctx):
         """.replace("\n        ", "\n").format(
             repo_name = repo_name,
             binary_name = binary_name,
-            **details
+            **details,
         )
     repo_ctx.file("BUILD.bazel", build)
 
