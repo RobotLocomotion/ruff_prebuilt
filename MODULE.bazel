@@ -36,6 +36,6 @@ bazel_dep(
 )
 bazel_dep(
     name = "rules_python",
-    version = "2.5.1",
+    version = "2.5.2",
     dev_dependency = True,
 )
